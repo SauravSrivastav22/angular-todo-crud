@@ -1,0 +1,12 @@
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #f5f8fb; color: #1f2933; }
+.container { max-width: 560px; margin: 2rem auto; background: #fff; padding: 2rem;
+  border-radius: 10px; box-shadow: 0 4px 14px rgba(11,61,98,.08); }
+h1 { color: #0b3d62; }
+.row { display: flex; gap: .5rem; margin-bottom: 1rem; }
+input[type=text] { flex: 1; padding: .6rem; border: 1px solid #cbd5e0; border-radius: 6px; }
+button { background: #2a7ab0; color: #fff; border: none; padding: .6rem 1rem; border-radius: 6px; cursor: pointer; }
+ul { list-style: none; padding: 0; }
+li { display: flex; align-items: center; gap: .5rem; padding: .4rem 0; border-bottom: 1px solid #eef2f6; }
+li span { flex: 1; }
+.done { text-decoration: line-through; color: #94a3b8; }
+.del { background: transparent; color: #c0392b; }
